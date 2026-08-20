@@ -24,14 +24,6 @@ pip install -r requirements.txt
 python experiments/run_4_1_synthetic.py --models full nf_only svp_only ng_mvlvm --q_values 10
 ```
 
-For the efficiency curve in Figure 1(b), use:
-
-```bash
-python experiments/run_4_1_synthetic.py --models full nf_only svp_only ng_mvlvm --q_values 2 4 6 8 10
-```
-
-Defaults follow the appendix: `N=500`, latent dimension `D=2`, `L/2=100`, `Q=10`, Adam, `20000` iterations, and evaluation every `500` iterations.
-
 ## Section 4.2 Representative Run
 
 Prepare `.npz` data files in one directory:
@@ -55,5 +47,3 @@ Defaults follow the appendix: latent dimension `D=5`, `L/2=100`, `Q=10`, objecti
 
 - Outputs are written under `outputs/` by default and are ignored by `.gitignore`.
 - The package does not include local datasets, trained checkpoints, generated figures, or result files.
-- The scripts are intended as representative reproduction code for the paper logic, not as a dump of every exploratory script used during development.
-
